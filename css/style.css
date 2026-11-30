@@ -1,0 +1,45 @@
+/* WayScape main stylesheet: imports fonts and all components.
+   The HTML links only this one file. */
+
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 17px;
+  color: #333333;
+  margin: 0;
+  background-color: #F7F9FC;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.card-white {
+  background: white;
+  padding: 30px;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin: 30px 0;
+}
+
+.footer {
+  background-color: #161A2D;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 40px;
+}
